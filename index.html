@@ -4,32 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Diagnóstico gratis de 15 minutos con Elizabeth · Elizabeth AF Coach</title>
-  <meta name="claude:search" content="Landing de una sola página para agendar un diagnóstico gratis de 15 minutos con una coach de pareja. Hero dividido con pregunta gancho, video y calendario, tarjetas de beneficios, diferenciadores, testimonios, pasos, cobertura y preguntas frecuentes, en verde oscuro, crema y dorado.">
+  <meta name="claude:search" content="Landing de una sola página para agendar un diagnóstico gratis de 15 minutos con una coach de pareja. Hero verde profundo dividido con pregunta gancho, video y calendario sobre formas redondeadas, tarjetas con etiquetas inclinadas, tarjeta flotante de diferenciadores, testimonios, pasos con palabras gigantes en contorno, cobertura y preguntas frecuentes, con títulos elegantes y palabras en letra manuscrita dorada.">
   <meta name="description" content="Una llamada personal y gratis con Elizabeth: miras dónde está tu relación hoy, qué la está desgastando y cuál es tu primer paso.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Marcellus&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-<!-- 1 · HERO DIVIDIDO: izquierda gancho + video, derecha calendario -->
+<!-- 1 · HERO DIVIDIDO: izquierda gancho + qué haces + video · derecha calendario -->
 <header class="hero" id="agendar">
+  <span class="mancha m1"></span><span class="mancha m2"></span>
   <div class="wrap hero-grid">
-    <div class="hero-izq">
+    <div class="hero-txt">
       <span class="etiqueta">Diagnóstico gratis · 15 minutos con Elizabeth</span>
-      <h1>¿Sientes que tu relación se está apagando y no sabes por dónde empezar?</h1>
+      <h1>¿Sientes que tu relación se está <em>apagando</em> y no sabes por dónde empezar?</h1>
       <p>En una llamada personal y gratis, Elizabeth te muestra dónde está tu relación hoy, qué la está desgastando y cuál es tu primer paso. Empiezas tú, sin que él participe.</p>
-      <figure class="ph" style="--ar:16/9" role="img" aria-label="Video corto de Elizabeth a cámara invitando al diagnóstico">
-        <i style="--img:url(img/img-01.webp)"></i>
-        <figcaption><b>IMG-01 · VIDEO REAL · 16:9</b>Portada del video: Elizabeth a cámara invitando al diagnóstico</figcaption>
-      </figure>
-      <ul class="chips"><li>Gratis</li><li>15 minutos</li><li>Videollamada</li><li>Desde tu casa</li></ul>
+      <div class="video">
+        <figure class="ph" style="--ar:16/9" role="img" aria-label="Video corto de Elizabeth a cámara invitando al diagnóstico">
+          <i style="--img:url(img/img-01.webp)"></i>
+          <figcaption><b>IMG-01 · VIDEO REAL · 16:9</b>Elizabeth a cámara invitando al diagnóstico</figcaption>
+        </figure>
+        <span class="play" aria-hidden="true">▶</span>
+      </div>
     </div>
 
     <div class="hero-der">
+      <span class="forma f1"></span><span class="forma f2"></span>
       <div class="caja-agenda">
-        <h2>Elige tu día y hora</h2>
+        <h2>Elige tu <em>día</em> y hora</h2>
         <!-- CALENDARIO-GHL: inicio · reemplaza este div por el código para insertar de GHL -->
         <div class="cal-pendiente">Aquí va el calendario de GHL</div>
         <!-- CALENDARIO-GHL: fin -->
@@ -40,55 +44,60 @@
 </header>
 
 <!-- 2 · BENEFICIOS -->
-<section>
+<section class="beneficios">
+  <span class="mancha m3"></span>
   <div class="wrap">
-    <h2 class="titulo-sec centro">Lo que te llevas en 15 minutos</h2>
+    <h2 class="titulo centro">Lo que te <em>llevas</em> en 15 minutos</h2>
     <div class="grid4">
-      <div class="card">
-        <figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ícono de un círculo dividido en siete partes"><i style="--img:url(img/img-02a.webp)"></i><figcaption><b>IMG-02a</b></figcaption></figure>
-        <h3>Tu relación en las 7 áreas</h3><p>Ves cuáles están fuertes y cuál te está pidiendo cuidado.</p>
-      </div>
-      <div class="card">
-        <figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ícono de una lupa sobre un corazón"><i style="--img:url(img/img-02b.webp)"></i><figcaption><b>IMG-02b</b></figcaption></figure>
-        <h3>El virus que la desgasta</h3><p>Entiendes qué pasa cuando discuten o se alejan, y cómo se frena.</p>
-      </div>
-      <div class="card">
-        <figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ícono de un pie dando un paso"><i style="--img:url(img/img-02c.webp)"></i><figcaption><b>IMG-02c</b></figcaption></figure>
-        <h3>Tu primer paso</h3><p>Sales con algo concreto para aplicar esa misma semana.</p>
-      </div>
-      <div class="card">
-        <figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ícono de una mujer con la mano en el pecho"><i style="--img:url(img/img-02d.webp)"></i><figcaption><b>IMG-02d</b></figcaption></figure>
-        <h3>Empiezas tú</h3><p>No necesitas que él participe para dar el primer paso.</p>
-      </div>
+      <article class="tarjeta">
+        <div class="tile"><span class="tag">Las 7 áreas</span>
+          <figure class="ph" style="--ar:1/1" role="img" aria-label="Ícono de un círculo dividido en siete partes"><i style="--img:url(img/img-02a.webp)"></i><figcaption>IMG-02a · IA · 1:1</figcaption></figure></div>
+        <h3>Tu relación hoy</h3><p>Ves cuáles áreas están fuertes y cuál te está pidiendo cuidado.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="tile"><span class="tag t2">El virus</span>
+          <figure class="ph" style="--ar:1/1" role="img" aria-label="Ícono de una lupa sobre un corazón"><i style="--img:url(img/img-02b.webp)"></i><figcaption>IMG-02b · IA · 1:1</figcaption></figure></div>
+        <h3>Qué la desgasta</h3><p>Entiendes qué pasa cuando discuten o se alejan, y cómo se frena.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="tile"><span class="tag">Primer paso</span>
+          <figure class="ph" style="--ar:1/1" role="img" aria-label="Ícono de un pie dando un paso"><i style="--img:url(img/img-02c.webp)"></i><figcaption>IMG-02c · IA · 1:1</figcaption></figure></div>
+        <h3>Algo concreto</h3><p>Sales con algo para aplicar esa misma semana.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="tile"><span class="tag t2">Empiezas tú</span>
+          <figure class="ph" style="--ar:1/1" role="img" aria-label="Ícono de una mujer con la mano en el pecho"><i style="--img:url(img/img-02d.webp)"></i><figcaption>IMG-02d · IA · 1:1</figcaption></figure></div>
+        <h3>Sin esperar a nadie</h3><p>No necesitas que él participe para dar el primer paso.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- 3 · BOTÓN -->
-<div class="franja-btn"><a class="btn" href="#agendar">Quiero mi diagnóstico gratis</a></div>
+<div class="franja-btn"><a class="btn" href="#agendar">Quiero mi diagnóstico gratis <span aria-hidden="true">→</span></a></div>
 
-<!-- 4 · POR QUÉ CON ELIZABETH -->
-<section class="blanco">
+<!-- 4 · POR QUÉ CON ELIZABETH (tarjeta flotante) -->
+<section class="porque">
   <div class="wrap">
-    <h2 class="titulo-sec centro">Por qué con Elizabeth</h2>
-    <div class="grid4">
-      <div class="dif"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de dos anillos entrelazados"><i style="--img:url(img/img-03a.webp)"></i><figcaption><b>IMG-03a</b></figcaption></figure>
-        <h3>30 años de matrimonio</h3><p>Lo que enseña, lo vive con Elkin.</p></div>
-      <div class="dif"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de un diploma"><i style="--img:url(img/img-03b.webp)"></i><figcaption><b>IMG-03b</b></figcaption></figure>
-        <h3>Coach ontológica con PNL</h3><p>Herramientas prácticas, no solo teoría.</p></div>
-      <div class="dif"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de varias parejas tomadas de la mano"><i style="--img:url(img/img-03c.webp)"></i><figcaption><b>IMG-03c</b></figcaption></figure>
-        <h3>Más de 200 parejas</h3><p>Acompañadas a volver a ser equipo.</p></div>
-      <div class="dif"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de un mapa con cinco señales"><i style="--img:url(img/img-03d.webp)"></i><figcaption><b>IMG-03d</b></figcaption></figure>
-        <h3>Método de los 5 Virus</h3><p>Un mapa claro de qué desgasta tu relación.</p></div>
+    <h2 class="titulo centro">Por qué con <em>Elizabeth</em></h2>
+    <div class="cifras">
+      <div class="cifra"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de dos anillos entrelazados"><i style="--img:url(img/img-03a.webp)"></i><figcaption>03a</figcaption></figure>
+        <p><b>30 años de matrimonio</b>Lo que enseña, lo vive con Elkin.</p></div>
+      <div class="cifra"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de un diploma"><i style="--img:url(img/img-03b.webp)"></i><figcaption>03b</figcaption></figure>
+        <p><b>Coach ontológica con PNL</b>Herramientas prácticas, no solo teoría.</p></div>
+      <div class="cifra"><span class="numero">+200</span>
+        <p><b>Parejas acompañadas</b>A volver a ser equipo.</p></div>
+      <div class="cifra"><figure class="ph ico" style="--ar:1/1" role="img" aria-label="Ilustración de un mapa con cinco señales"><i style="--img:url(img/img-03d.webp)"></i><figcaption>03d</figcaption></figure>
+        <p><b>Método de los 5 Virus</b>Un mapa claro de qué desgasta tu relación.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 5 · TESTIMONIOS (solo reales, con permiso) -->
-<section>
+<section class="testis">
   <div class="wrap">
-    <h2 class="titulo-sec centro">Lo que dicen quienes ya empezaron</h2>
-    <div class="grid3 testis">
+    <h2 class="titulo centro claro">Lo que dicen quienes ya <em>empezaron</em></h2>
+    <div class="grid3">
       <figure class="ph" style="--ar:9/16" role="img" aria-label="Testimonio real en video"><i style="--img:url(img/img-04a.webp)"></i><figcaption><b>IMG-04a · REAL · 9:16</b>Agrega aquí tu primer testimonio</figcaption></figure>
       <figure class="ph" style="--ar:9/16" role="img" aria-label="Testimonio real en video"><i style="--img:url(img/img-04b.webp)"></i><figcaption><b>IMG-04b · REAL · 9:16</b>Agrega aquí tu segundo testimonio</figcaption></figure>
       <figure class="ph" style="--ar:9/16" role="img" aria-label="Testimonio real en video"><i style="--img:url(img/img-04c.webp)"></i><figcaption><b>IMG-04c · REAL · 9:16</b>Agrega aquí tu tercer testimonio</figcaption></figure>
@@ -97,42 +106,48 @@
 </section>
 
 <!-- 6 · CÓMO FUNCIONA -->
-<section class="blanco">
+<section class="como-sec">
+  <span class="contorno c1" aria-hidden="true">primer</span>
+  <span class="contorno c2" aria-hidden="true">paso</span>
   <div class="wrap como">
     <div>
-      <h2 class="titulo-sec">Así funciona</h2>
+      <h2 class="titulo">Así <em>funciona</em></h2>
       <ol class="pasos">
-        <li><div><strong>Eliges el día y la hora</strong> en el calendario.</div></li>
-        <li><div><strong>Respondes 3 preguntas cortas</strong> para que Elizabeth llegue preparada.</div></li>
-        <li><div><strong>Te llega la confirmación</strong> y los recordatorios por WhatsApp.</div></li>
-        <li><div><strong>Te conectas 15 minutos</strong> con Elizabeth por videollamada.</div></li>
-        <li><div><strong>Sales con tu primer paso</strong> y la recomendación de tu camino.</div></li>
+        <li><strong>Eliges el día y la hora</strong> en el calendario.</li>
+        <li><strong>Respondes 3 preguntas cortas</strong> para que Elizabeth llegue preparada.</li>
+        <li><strong>Te llega la confirmación</strong> y los recordatorios por WhatsApp.</li>
+        <li><strong>Te conectas 15 minutos</strong> con Elizabeth por videollamada.</li>
+        <li><strong>Sales con tu primer paso</strong> y la recomendación de tu camino.</li>
       </ol>
-      <a class="btn" href="#agendar">Elegir mi día y hora</a>
+      <a class="btn" href="#agendar">Elegir mi día y hora <span aria-hidden="true">→</span></a>
     </div>
-    <figure class="ph" style="--ar:4/5" role="img" aria-label="Ilustración de una mujer tranquila y sonriente sobre fondo verde de la marca">
-      <i style="--img:url(img/img-05.webp)"></i>
-      <figcaption><b>IMG-05 · IA · 4:5</b>Mujer tranquila y sonriente, con el resultado, sobre el verde de la marca</figcaption>
-    </figure>
+    <div class="como-foto">
+      <span class="forma f3"></span><span class="forma f4"></span>
+      <figure class="ph" style="--ar:4/5" role="img" aria-label="Ilustración de una mujer tranquila y sonriente sobre el verde de la marca">
+        <i style="--img:url(img/img-05.webp)"></i>
+        <figcaption><b>IMG-05 · IA · 4:5</b>Mujer tranquila y sonriente, sobre el verde de la marca</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
 <!-- 7 · COBERTURA -->
 <section class="cobertura">
   <div class="wrap centro">
-    <h2 class="titulo-sec">Desde donde estés</h2>
+    <h2 class="titulo">Desde <em>donde</em> estés</h2>
     <p>El diagnóstico es 100% en línea, por videollamada. <!-- Verificar: países que atienden --></p>
     <figure class="ph mapa" style="--ar:16/9" role="img" aria-label="Mapa resaltado de los países que atienden">
       <i style="--img:url(img/img-06.webp)"></i>
       <figcaption><b>IMG-06 · IA · 16:9</b>Mapa resaltado de los países que atienden (Verificar cuáles)</figcaption>
     </figure>
+    <div class="pildoras"><span>100% en línea</span><span>Videollamada</span><span>Desde tu casa</span><span>Gratis</span><span>15 minutos</span></div>
   </div>
 </section>
 
 <!-- 8 · PREGUNTAS + RESPALDO -->
-<section>
+<section class="faq">
   <div class="wrap angosto">
-    <h2 class="titulo-sec centro">Preguntas frecuentes</h2>
+    <h2 class="titulo centro">Preguntas <em>frecuentes</em></h2>
     <details><summary>¿De verdad es gratis?</summary><p>Sí. Son 15 minutos sin costo. Si al final tiene sentido, Elizabeth te cuenta cómo te puede acompañar, y tú decides con calma.</p></details>
     <details><summary>¿Tiene que estar mi pareja?</summary><p>No. Empiezas tú. Si él quiere unirse, bienvenido.</p></details>
     <details><summary>¿Esto es terapia?</summary><p>No. Es coaching práctico. No reemplaza la atención psicológica cuando se necesita.</p></details>
@@ -145,8 +160,8 @@
 <!-- 9 · BOTÓN FINAL -->
 <section class="cierre">
   <div class="wrap">
-    <h2>Tu relación no necesita que lo resuelvas todo hoy. Solo tu primer paso.</h2>
-    <a class="btn" href="#agendar">Quiero mi diagnóstico gratis</a>
+    <h2>Tu relación no necesita que lo resuelvas todo hoy. Solo tu <em>primer paso</em>.</h2>
+    <a class="btn" href="#agendar">Quiero mi diagnóstico gratis <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
